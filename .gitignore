@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# The person's own data never belongs here. It lives in ~/backdoor on their computer.
+*.db
+*.db-*
+mail.json
+alerts.log
+dashboard.html
+files/
+.claude/settings.local.json
